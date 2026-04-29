@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Page</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1em;
+            text-align: center;
+        }
+
+        nav {     
+            text-align: center;
+            gap: 1em;
+            margin-bottom: 1em;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding:1em;
+            background-color: #444;
+            border-radius: 5px;
+            margin:2em;
+           
+        }
+
+         a:hover {
+            background-color: #555;
+        
+        }
+
+        .search-bar {
+            padding: 0.5em;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .product-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1em;
+            padding: 1em;
+        }
+
+        .product {
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 1em;
+            text-align: center;
+            transition: box-shadow 0.3s;
+        }
+        .product img {
+            width: 100%;
+            height: auto;
+            border-bottom: 1px solid #ddd;
+            margin-bottom: 1em;
+        }
+
+        .product h2 {
+            font-size: 1.2em;
+            margin: 0.5em 0;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+            margin: 0.5em 0;
+        }
+
+        .buy-now {
+            padding: 0.5em 1em;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .buy-now:hover {
+            background-color: #218838;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1em;
+            background-color: #333;
+            color: white;
+            margin-top: 2em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#">Products</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <input type="text" placeholder="Search....." class="search-bar">
+        </nav>
+        <h1>Welcome to Our Product Page</h1>
+    </header>
+
+    <main>
+        <section class="product-list">
+            <div class="product">
+                <img src="https://d1iv6qgcmtzm6l.cloudfront.net/products/lg_DOpbhjsNCb4fWVrOkbl1k00YfB0WRaKHV4nLfc2R.jpg">
+                <h2>Apple iPhone 14 Pro Max 1TB</h2>
+                <p class="price">Rs 450,000</p>
+                <button class="buy-now">Buy Now</button>
+            </div>
+            <div class="product">
+                <img src="https://d1iv6qgcmtzm6l.cloudfront.net/products/lg_58SUpuCqea1jrikGCFPpYKEygUuKZkEeR9NIY85Z.jpg">
+                <h2>Apple iPhone 15 Pro Max 1TB</h2>
+                <p class="price">Rs 550,000</p>
+                <button class="buy-now">Buy Now</button>
+            </div>
+            <div class="product">
+                <img src="https://d1iv6qgcmtzm6l.cloudfront.net/products/lg_29T3KtQNnvc3im7bkWYejzACtgjfAaqSjzhf1uYa.jpg">
+                <h2>Samsung Galaxy Flip 6</h2>
+                <p class="price">Rs 362,999</p>
+                <button class="buy-now">Buy Now</button>
+            </div>
+            <div class="product">
+                <img src="https://d1iv6qgcmtzm6l.cloudfront.net/products/lg_yF3bcJMpgAJhv0KihaLtOEKyFCNFTu4YWW9Uwi2h.jpg" >
+                <h2>Google Pixel 8</h2>
+                <p class="price">$250000</p>
+                <button class="buy-now">Buy Now</button>
+            </div>
+            <div class="product">
+                <img src="https://d1iv6qgcmtzm6l.cloudfront.net/products/lg_c19L2WhT8QEceMbtygCEXOcnsTQTn9gSdqgZUIzV.jpg">
+                <h2>OnePlus 12R</h2>
+                <p class="price">$100000</p>
+                <button class="buy-now">Buy Now</button>
+            </div>
+            <div class="product">
+                <img src="https://d1iv6qgcmtzm6l.cloudfront.net/products/lg_nSMkxEWFcBClBcLesVJ7yhLt2F8p2BZpls7RRUk1.jpg" >
+                <h2>Apple iPhone 16 Pro Max 256GB</h2>
+                <p class="price">Rs 600,000</p>
+                <button class="buy-now">Buy Now</button>
+            </div>
+            <div class="product">
+                <img src="https://d1iv6qgcmtzm6l.cloudfront.net/product_galleries/lg_wstSm7JsW6FX7JILlrHyFHUNIJD7fCSO3ojWQ8Ey.jpg">
+                <h2>Samsung Galaxy S24 Ultra</h2>
+                <p class="price">RS 300000</p>
+                <button class="buy-now">Buy Now</button>
+            </div>
+            <div class="product">
+                <img src="https://d1iv6qgcmtzm6l.cloudfront.net/products/lg_Ne5ukg95bPPglTYse3Nz32ODn3baYXLCLpERcgVB.jpg">
+                <h2>Apple iPad Pro</h2>
+                <p class="price">Rs 350000</p>
+                <button class="buy-now">Buy Now</button>
+            </div>
+            <div class="product">
+                <img src="https://d1iv6qgcmtzm6l.cloudfront.net/products/lg_2tVrIaJttrympDdZLl069avEpW5F25oLgib2HywI.jpg">
+                <h2>Apple iPhone 15 128GB</h2>
+                <p class="price">RS 250000</p>
+                <button class="buy-now">Buy Now</button>
+            </div>
+            <div class="product">
+                <img src="https://d1iv6qgcmtzm6l.cloudfront.net/products/lg_hpseeJO0krnyWVJlX4ByDwH4Ay1XiVTHDAaMNqn8.jpg">
+                <h2>Apple iPhone 12 mini 256GB</h2>
+                <p class="price">Rs 150000</p>
+                <button class="buy-now">Buy Now</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 hamza Mobile Store . All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
